@@ -5,7 +5,7 @@
 <div
    align="center">
   <a
-     href="gurbield.png">
+     href="gurbuild.png">
     <img
        src="gurbuild.png"
        width="500"
