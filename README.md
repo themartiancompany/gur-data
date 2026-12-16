@@ -1,5 +1,14 @@
 # Git\* User Repository (Gur) Data
 
+<div
+   align="center">
+  <img
+     src="gurbuildscape.png"
+     width="500"
+     align="center"
+  />
+</div>
+
 This resource contains
 [`gur`](
   https://gur.humaninstrumentalityproject.org)
