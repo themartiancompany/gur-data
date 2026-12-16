@@ -71,7 +71,7 @@ build-html:
 	  "variables.rst" > \
 	  "build/variables.rst"; \
 	_HTTP_URL="$(_HTTP_URL)"; \
-	if [[ "$(_GHPAGES_CUSTOM_DOMAIN)" == "true" ]]; then \
+	if [[ "$(_GHPAGES_CUSTOM_DOMAIN)" == "false" ]]; then \
 	  _HTTP_URL="$(_GHPAGES_HTTP_URL)"; \
 	fi; \
 	sed \
