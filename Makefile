@@ -195,13 +195,6 @@ build-html-rst-pandoc:
 
 build-gh-pages:
 
-	make \
-	  build-html
-	git \
-	  init \
-	    "build" \
-	    --initial-branch \
-	      "gh-pages" || \
 	git \
 	  clone \
 	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" \
@@ -210,18 +203,26 @@ build-gh-pages:
 	    "build" || \
 	true; \
 	git \
+	  init \
+	    "build" \
+	    --initial-branch \
+	      "gh-pages" || \
+	true; \
+	make \
+	  build-html
+	git \
 	  -C \
 	    "build" \
 	  remote \
 	    add \
-	      "origin" \
+	      "origin-$(_GITHUB_NS)" \
 	      "github:$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" || \
 	true; \
 	git \
 	  -C \
 	    "build" \
 	  pull \
-	    "origin" \
+	    "origin-$(_GITHUB_NS)" \
 	      "gh-pages" || \
 	true; \
 	cd \
@@ -257,7 +258,7 @@ publish-gh-pages:
 	  "build"; \
 	git \
 	  push \
-	    "origin" \
+	    "origin-$(_GITHUB_NS)" \
 	    "gh-pages" \
 	    --force || \
 	true
