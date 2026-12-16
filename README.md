@@ -1,15 +1,19 @@
-# Gur Data
+# Git\* User Repository (Gur) Data
 
-This repository contains
-[Gur](
-  https://github.com/themartiancompany/gur)
-uncensorable application store static
-binary data.
+This resource contains
+[`gur`](
+  https://gur.humaninstrumentalityproject.org)
+uncensorable application store git mirrors
+management program static binary data.
 
 - [Logos](
      logos.md)
+- [Authors](
+    AUTHORS.rst)
 
 ### License
 
-The Ur is developed by Pellegrino Prevete and released under the
-terms of the GNU Affero General Public License version 3.
+The `gur` is developed by Pellegrino Prevete and released under the
+terms of the
+[GNU Affero General Public License version 3](
+  COPYING).
