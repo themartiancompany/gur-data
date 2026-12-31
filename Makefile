@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0
 
 #    -----------------------------------------------------
-#    Copyright © 2024, 2025, 2026  Pellegrino Prevete
+#    Copyright © 2024, 2025, 2026, 2027  Pellegrino Prevete
 #
 #    All rights reserved
 #    -----------------------------------------------------
@@ -25,7 +25,7 @@
 #    If not, see <https://www.gnu.org/licenses/>.
 
 SHELL ?= bash
-_VERSION ?= 0.0.0
+_VERSION ?= 0.0.0.0.0.0.0.0.0.0.0.0.1.1
 _PROJECT=gur
 _DATA_TYPE ?= data
 _GHPAGES_CUSTOM_DOMAIN ?= true
