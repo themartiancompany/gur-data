@@ -58,15 +58,15 @@ A square logo.
 
 
 - [Windows Vista `.ico` high-res icon](
-    ur-vista.ico)
+    gur-vista.ico)
   ([GIMP `.xcf` source file](
-     ur-vista.xcf))
+     gur-vista.xcf))
 
 
 - [Windows XP/NT `.ico` icon](
-    ur-xp.ico)
+    gur-xp.ico)
   ([GIMP `.xcf` source file](
-     ur-xp.xcf))
+     gur-xp.xcf))
 
 
 ### Landscape
